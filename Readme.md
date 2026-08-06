@@ -10,7 +10,7 @@
 
 ### 🚀 **Live Demo**
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://share.streamlit.io](https://fraud-detection-mlops-system-0000.streamlit.app/))
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/keshav-077/Fraud-Detection-MLOps-System)
 
 ---
