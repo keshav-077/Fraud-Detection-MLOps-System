@@ -1,0 +1,20 @@
+# Streamlit Cloud Deployment Requirements
+# Use this file for deploying ONLY the Streamlit app
+# (Excludes FastAPI, MLflow UI, and monitoring dependencies)
+
+# Core Framework
+streamlit>=1.32.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn==1.6.1
+imbalanced-learn==0.13.0
+
+# Visualization
+seaborn>=0.13.0
+matplotlib>=3.7.0
+
+# Note: MLflow, FastAPI, Uvicorn, Prometheus not needed for Streamlit-only deployment
